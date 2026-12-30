@@ -57,10 +57,10 @@ import mihon.icons.materialsymbols.rounded.Image
 
 private const val COLLAPSED_LINE_LIMIT = 5
 private const val COLLAPSED_CHAR_THRESHOLD = 260
-private const val EP_SCHEME_PREFIX = "anizen://comment-ep/"
+private const val EP_SCHEME_PREFIX = "ngen://comment-ep/"
 
 // ANZ -->
-private const val USER_SCHEME_PREFIX = "anizen://comment-user/"
+private const val USER_SCHEME_PREFIX = "ngen://comment-user/"
 private const val SPOILER_CHIP_PREVIEW_CHARS = 32
 private const val WORD_SNAP_WINDOW = 20
 private const val MIN_TOUCH_TARGET_DP = 48

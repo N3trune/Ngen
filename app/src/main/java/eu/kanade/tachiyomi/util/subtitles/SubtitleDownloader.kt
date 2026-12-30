@@ -83,7 +83,7 @@ object SubtitleDownloader {
         // Fallback to public device downloads directory
         val fallback = File(
             Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),
-            "AniZen/subtitles/$safeSource/$safeAnime",
+            "Ngen/subtitles/$safeSource/$safeAnime",
         )
         if (!fallback.exists()) {
             fallback.mkdirs()

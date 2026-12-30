@@ -35,7 +35,7 @@ class BangumiInterceptor(private val bangumi: Bangumi) : Interceptor {
         return originalRequest.newBuilder()
             .header(
                 "User-Agent",
-                "salmanbappi/AniZen/v${BuildConfig.VERSION_NAME} (Android) (https://github.com/salmanbappi/AniZen)",
+                "N3trune/Ngen/v${BuildConfig.VERSION_NAME} (Android) (https://github.com/N3trune/Ngen)",
             )
             .apply {
                 if (originalRequest.method == "GET") {

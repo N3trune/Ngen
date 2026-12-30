@@ -1,10 +1,10 @@
 // ANZ -->
-package anizen.core.downloader.worker
+package ngen.core.downloader.worker
 
-import anizen.core.downloader.model.DownloadProgress
-import anizen.core.downloader.model.DownloadState
-import anizen.core.downloader.orchestrator.HostConcurrencyController
-import anizen.core.downloader.policy.HttpPolicy
+import ngen.core.downloader.model.DownloadProgress
+import ngen.core.downloader.model.DownloadState
+import ngen.core.downloader.orchestrator.HostConcurrencyController
+import ngen.core.downloader.policy.HttpPolicy
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.delay

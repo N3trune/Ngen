@@ -192,14 +192,14 @@
 
         <!-- Discord section -->
     <string name="discord_download_button_anime">Watch on %s</string>
-    <string name="discord_app_description_anime">AniZen - an anime watching app</string>
+    <string name="discord_app_description_anime">Ngen - an anime watching app</string>
     <string name="show_episodes_titles_title">Show Episodes Titles</string>
     <string name="show_episodes_titles_subtitle">Show the title of the episode you are watching</string>
     <string name="video">Video</string>
     <string name="pref_discord_show_progress_summary_episode">Display the current episode progress</string>
     <string name="pref_discord_show_timestamp_summary_episode">Display elapsed/remaining time</string>
 
-        <!-- AniZen -->
+        <!-- Ngen -->
     <string name="pref_library_summary_episode">Categories, global update, episode swipe</string>
     <string name="pref_category_delete_episodes">Delete episodes</string>
     <string name="pref_remove_bookmarked_episodes">Allow deleting bookmarked episodes</string>

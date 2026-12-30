@@ -23,13 +23,13 @@ class CommentsPreferences(
         preferenceStore.getBoolean("dantotsu_comments_blur_profanity", true)
 
     fun imageUploadEndpoint(): Preference<String> =
-        preferenceStore.getString("anizen_comments_image_upload_url", "")
+        preferenceStore.getString("ngen_comments_image_upload_url", "")
 
     fun imageUploadAuthHeader(): Preference<String> =
-        preferenceStore.getString(Preference.privateKey("anizen_comments_image_upload_auth"), "")
+        preferenceStore.getString(Preference.privateKey("ngen_comments_image_upload_auth"), "")
 
     fun mediaOverride(animeId: Long): Preference<String> =
-        preferenceStore.getString("anizen_comments_media_override_$animeId", "")
+        preferenceStore.getString("ngen_comments_media_override_$animeId", "")
 
     fun loadCachedUser(): DantotsuUser? {
         val raw = cachedUserJson().get()

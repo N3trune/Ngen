@@ -73,7 +73,6 @@ object SettingsDiscordScreen : SearchableSettings {
         val showTimestampPref = connectionsPreferences.discordShowTimestamp()
         val showButtonsPref = connectionsPreferences.discordShowButtons()
         val showDownloadButtonPref = connectionsPreferences.discordShowDownloadButton()
-        val showDiscordButtonPref = connectionsPreferences.discordShowDiscordButton()
 
         val enableDRPC by enableDRPCPref.collectAsState()
         val useChapterTitles by useChapterTitlesPref.collectAsState()
@@ -213,12 +212,6 @@ object SettingsDiscordScreen : SearchableSettings {
                         pref = showDownloadButtonPref,
                         title = stringResource(R.string.pref_discord_show_download_button),
                         subtitle = stringResource(R.string.pref_discord_show_download_button_summary),
-                        enabled = showButtons,
-                    ),
-                    Preference.PreferenceItem.SwitchPreference(
-                        pref = showDiscordButtonPref,
-                        title = stringResource(R.string.pref_discord_show_discord_button),
-                        subtitle = stringResource(R.string.pref_discord_show_discord_button_summary),
                         enabled = showButtons,
                     ),
                 ),

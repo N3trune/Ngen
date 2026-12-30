@@ -1,20 +1,20 @@
 // ANZ -->
-package anizen.core.downloader
+package ngen.core.downloader
 
 import android.content.Context
-import anizen.core.downloader.model.DownloadProgress
-import anizen.core.downloader.model.DownloadRequest
-import anizen.core.downloader.model.DownloadState
-import anizen.core.downloader.orchestrator.DashDownloadPipeline
-import anizen.core.downloader.orchestrator.HlsDownloadPipeline
-import anizen.core.downloader.orchestrator.HostConcurrencyController
-import anizen.core.downloader.orchestrator.HttpProbe
-import anizen.core.downloader.policy.ChunkStore
-import anizen.core.downloader.policy.DomainPolicyStore
-import anizen.core.downloader.policy.DownloadDatabase
-import anizen.core.downloader.worker.MultiPartHttpWorker
-import anizen.core.downloader.worker.SegmentWorker
-import anizen.core.downloader.worker.SingleStreamWorker
+import ngen.core.downloader.model.DownloadProgress
+import ngen.core.downloader.model.DownloadRequest
+import ngen.core.downloader.model.DownloadState
+import ngen.core.downloader.orchestrator.DashDownloadPipeline
+import ngen.core.downloader.orchestrator.HlsDownloadPipeline
+import ngen.core.downloader.orchestrator.HostConcurrencyController
+import ngen.core.downloader.orchestrator.HttpProbe
+import ngen.core.downloader.policy.ChunkStore
+import ngen.core.downloader.policy.DomainPolicyStore
+import ngen.core.downloader.policy.DownloadDatabase
+import ngen.core.downloader.worker.MultiPartHttpWorker
+import ngen.core.downloader.worker.SegmentWorker
+import ngen.core.downloader.worker.SingleStreamWorker
 import okhttp3.OkHttpClient
 import java.io.File
 import java.io.IOException

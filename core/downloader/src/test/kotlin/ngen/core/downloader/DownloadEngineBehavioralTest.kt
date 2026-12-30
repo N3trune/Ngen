@@ -1,9 +1,9 @@
 // ANZ -->
-package anizen.core.downloader
+package ngen.core.downloader
 
-import anizen.core.downloader.model.DownloadRequest
-import anizen.core.downloader.orchestrator.HostConcurrencyController
-import anizen.core.downloader.policy.HttpPolicy
+import ngen.core.downloader.model.DownloadRequest
+import ngen.core.downloader.orchestrator.HostConcurrencyController
+import ngen.core.downloader.policy.HttpPolicy
 import com.sun.net.httpserver.HttpServer
 import kotlinx.coroutines.runBlocking
 import okhttp3.OkHttpClient

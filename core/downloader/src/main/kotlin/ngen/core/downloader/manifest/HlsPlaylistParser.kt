@@ -1,5 +1,5 @@
 // ANZ -->
-package anizen.core.downloader.manifest
+package ngen.core.downloader.manifest
 
 import java.net.URI
 import java.nio.ByteBuffer

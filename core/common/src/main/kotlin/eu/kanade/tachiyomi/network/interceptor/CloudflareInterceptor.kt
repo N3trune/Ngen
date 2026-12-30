@@ -104,7 +104,7 @@ class CloudflareInterceptor(
         // ANZ -->
         return userAgent
             .replace(ANIYOMI_USER_AGENT_REGEX, "")
-            .replace(ANIZEN_USER_AGENT_REGEX, "")
+            .replace(NGEN_USER_AGENT_REGEX, "")
             .replace(TACHIYOMI_USER_AGENT_REGEX, "")
             .replace("; wv", "")
             .trim()
@@ -169,7 +169,7 @@ class CloudflareInterceptor(
                         challengeFound = true
                     }
                 },
-                "anizen",
+                "ngen",
             )
             // ANZ <--
 
@@ -207,8 +207,8 @@ class CloudflareInterceptor(
                             // Listen for Cloudflare interactive challenges
                             window.addEventListener('message', function(e) {
                                 if (e.data && (e.data === 'interactiveBegin' || (typeof e.data === 'object' && e.data.event === 'interactiveBegin'))) {
-                                    if (window.anizen && window.anizen.interactiveBegin) {
-                                        window.anizen.interactiveBegin();
+                                    if (window.ngen && window.ngen.interactiveBegin) {
+                                        window.ngen.interactiveBegin();
                                     }
                                 }
                             });
@@ -401,7 +401,7 @@ private const val SOLVE_GRACE_MS = 90_000L // ANZ
 
 // Hoisted out of the interceptor body: these previously recompiled on every request.
 private val ANIYOMI_USER_AGENT_REGEX = Regex("\\s+Aniyomi/\\S+", RegexOption.IGNORE_CASE)
-private val ANIZEN_USER_AGENT_REGEX = Regex("\\s+AniZen/\\S+", RegexOption.IGNORE_CASE)
+private val NGEN_USER_AGENT_REGEX = Regex("\\s+Ngen/\\S+", RegexOption.IGNORE_CASE)
 private val TACHIYOMI_USER_AGENT_REGEX = Regex("\\s+Tachiyomi/\\S+", RegexOption.IGNORE_CASE)
 private val CHROME_VERSION_REGEX = Regex("Chrome/(\\d+)")
 

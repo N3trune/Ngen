@@ -1,8 +1,8 @@
 // ANZ -->
-package anizen.core.downloader.orchestrator
+package ngen.core.downloader.orchestrator
 
-import anizen.core.downloader.model.ProbeResult
-import anizen.core.downloader.policy.HttpPolicy
+import ngen.core.downloader.model.ProbeResult
+import ngen.core.downloader.policy.HttpPolicy
 import okhttp3.Headers
 import okhttp3.OkHttpClient
 import okhttp3.Request

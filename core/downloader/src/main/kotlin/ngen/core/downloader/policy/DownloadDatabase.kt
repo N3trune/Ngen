@@ -1,12 +1,12 @@
 // ANZ -->
-package anizen.core.downloader.policy
+package ngen.core.downloader.policy
 
 import android.content.ContentValues
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
-import anizen.core.downloader.model.ChunkManifest
-import anizen.core.downloader.model.ChunkState
+import ngen.core.downloader.model.ChunkManifest
+import ngen.core.downloader.model.ChunkState
 
 /**
  * SQLite persistence for download chunk offsets (1DM C0547Mc / ThreadInfo equivalent).
@@ -145,7 +145,7 @@ class DownloadDatabase(context: Context) : SQLiteOpenHelper(
     }
 
     companion object {
-        private const val DB_NAME = "anizen_downloader_chunks.db"
+        private const val DB_NAME = "ngen_downloader_chunks.db"
         private const val DB_VERSION = 1
     }
 }

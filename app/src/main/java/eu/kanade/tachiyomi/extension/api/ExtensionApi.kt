@@ -109,7 +109,7 @@ internal class ExtensionApi {
                     else -> eu.kanade.tachiyomi.extension.model.ContentWarning.UNSPECIFIED
                 }
                 Extension.Available(
-                    name = ext.name.substringAfter("Aniyomi: ").substringAfter("AniZen: "),
+                    name = ext.name.substringAfter("Aniyomi: ").substringAfter("Ngen: "),
                     pkgName = ext.packageName,
                     versionName = ext.versionName,
                     versionCode = ext.versionCode,

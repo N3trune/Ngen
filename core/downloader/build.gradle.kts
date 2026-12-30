@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "anizen.core.downloader"
+    namespace = "ngen.core.downloader"
 }
 
 dependencies {

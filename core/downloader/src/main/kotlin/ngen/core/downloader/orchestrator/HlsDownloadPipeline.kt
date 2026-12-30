@@ -1,15 +1,15 @@
 // ANZ -->
-package anizen.core.downloader.orchestrator
+package ngen.core.downloader.orchestrator
 
-import anizen.core.downloader.manifest.HlsKeyMethod
-import anizen.core.downloader.manifest.HlsMasterPlaylist
-import anizen.core.downloader.manifest.HlsMediaPlaylist
-import anizen.core.downloader.manifest.HlsPlaylistParser
-import anizen.core.downloader.model.DownloadProgress
-import anizen.core.downloader.model.DownloadState
-import anizen.core.downloader.policy.HttpPolicy
-import anizen.core.downloader.postprocess.StreamMuxer
-import anizen.core.downloader.worker.SegmentWorker
+import ngen.core.downloader.manifest.HlsKeyMethod
+import ngen.core.downloader.manifest.HlsMasterPlaylist
+import ngen.core.downloader.manifest.HlsMediaPlaylist
+import ngen.core.downloader.manifest.HlsPlaylistParser
+import ngen.core.downloader.model.DownloadProgress
+import ngen.core.downloader.model.DownloadState
+import ngen.core.downloader.policy.HttpPolicy
+import ngen.core.downloader.postprocess.StreamMuxer
+import ngen.core.downloader.worker.SegmentWorker
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive

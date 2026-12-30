@@ -1,5 +1,5 @@
 // ANZ -->
-package anizen.core.downloader.manifest
+package ngen.core.downloader.manifest
 
 import org.xmlpull.v1.XmlPullParser
 import org.xmlpull.v1.XmlPullParserFactory

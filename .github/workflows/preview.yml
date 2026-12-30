@@ -95,7 +95,7 @@ jobs:
           DIFF=$(cat .github/ai/diff.txt)
 
           cat > .github/ai/full_prompt.txt <<EOF
-          You are an excited team member of AniZen! Write a friendly and hyped 'Changelog' for our fans. 
+          You are an excited team member of Ngen! Write a friendly and hyped 'Changelog' for our fans. 
           Summarize WHAT IS NEW and WHAT CHANGED.
           Use emojis like 🚀, ✨, and 🛠️. Group into 'What's New', 'Fixed', and 'Polished'.
           CRITICAL: Do NOT mention technical details like 'diffs', 'commits', or file paths. Focus on user-facing features!
@@ -178,15 +178,15 @@ jobs:
           cd app/build/outputs/apk/preview/
           for f in *.apk; do
             if [[ "$f" == *"universal"* ]]; then
-              mv "$f" "AniZen-Preview-${{ env.TAG }}-universal.apk"
+              mv "$f" "Ngen-Preview-${{ env.TAG }}-universal.apk"
             elif [[ "$f" == *"arm64-v8a"* ]]; then
-              mv "$f" "AniZen-Preview-${{ env.TAG }}-arm64-v8a.apk"
+              mv "$f" "Ngen-Preview-${{ env.TAG }}-arm64-v8a.apk"
             elif [[ "$f" == *"armeabi-v7a"* ]]; then
-              mv "$f" "AniZen-Preview-${{ env.TAG }}-armeabi-v7a.apk"
+              mv "$f" "Ngen-Preview-${{ env.TAG }}-armeabi-v7a.apk"
             elif [[ "$f" == *"x86_64"* ]]; then
-              mv "$f" "AniZen-Preview-${{ env.TAG }}-x86_64.apk"
+              mv "$f" "Ngen-Preview-${{ env.TAG }}-x86_64.apk"
             elif [[ "$f" == *"x86"* ]]; then
-              mv "$f" "AniZen-Preview-${{ env.TAG }}-x86.apk"
+              mv "$f" "Ngen-Preview-${{ env.TAG }}-x86.apk"
             else
               rm -f "$f"
             fi
@@ -195,7 +195,7 @@ jobs:
       - name: Upload APK Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: AniZen-Preview-${{ env.TAG }}
+          name: Ngen-Preview-${{ env.TAG }}
           path: app/build/outputs/apk/preview/*.apk
 
       - name: Reset Accumulator on Success
@@ -212,12 +212,12 @@ jobs:
       - name: Create Release in Preview Repo
         uses: softprops/action-gh-release@v1
         with:
-          repository: salmanbappi/anizen-preview
+          repository: N3trune/Ngen-preview
           token: ${{ secrets.GH_PAT || github.token }}
           tag_name: ${{ env.TAG }}
-          name: AniZen Preview ${{ env.TAG }}
+          name: Ngen Preview ${{ env.TAG }}
           body: |
-            ### 🌟 AniZen Preview Release (${{ env.TAG }})
+            ### 🌟 Ngen Preview Release (${{ env.TAG }})
             
             ${{ env.AI_CHANGELOG }}
             
@@ -228,39 +228,3 @@ jobs:
           files: app/build/outputs/apk/preview/*.apk
           prerelease: false
           generate_release_notes: false
-
-      - name: Send Log to Discord
-        if: success()
-        env:
-          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-        run: |
-          # Define clean links for Markdown
-          RELEASE_URL="https://github.com/salmanbappi/anizen-preview/releases/tag/${{ env.TAG }}"
-          COMMIT_URL="${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}"
-          
-          EMBED_TITLE="🛠️ Preview Build Update (${{ env.TAG }})"
-          EMBED_DESC=$(cat <<EOF
-          ${{ env.AI_CHANGELOG }}
-
-          ---
-          **📥 [Download Preview APK]($RELEASE_URL)**
-          **🔗 [View Commit Details]($COMMIT_URL)**
-          EOF
-          )
-
-          # Encode using jq for a clean Discord Embed payload
-          PAYLOAD=$(jq -n \
-            --arg title "$EMBED_TITLE" \
-            --arg desc "$EMBED_DESC" \
-            '{
-              embeds: [{
-                title: $title,
-                description: $desc,
-                color: 5814783
-              }]
-            }')
-          
-          curl -X POST -H "Authorization: Bot $DISCORD_BOT_TOKEN" \
-               -H "Content-Type: application/json" \
-               -d "$PAYLOAD" \
-               https://discord.com/api/v10/channels/1482262233227464714/messages

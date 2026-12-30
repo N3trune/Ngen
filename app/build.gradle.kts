@@ -35,7 +35,7 @@ android {
                 propFile.inputStream().use { props.load(it) }
             }
 
-            storeFile = file("anizen.jks")
+            storeFile = file("ngen.jks")
             storePassword = props.getProperty("storePassword") ?: System.getenv("SIGNING_STORE_PASSWORD") ?: ""
             keyAlias = props.getProperty("keyAlias") ?: System.getenv("SIGNING_KEY_ALIAS") ?: ""
             keyPassword = props.getProperty("keyPassword") ?: System.getenv("SIGNING_KEY_PASSWORD") ?: ""
@@ -55,12 +55,12 @@ android {
     // ANZ <--
 
     defaultConfig {
-        applicationId = "app.anizen"
+        applicationId = "app.ngen"
 
         versionCode = 736
         versionName = "1.1.9"
 
-        manifestPlaceholders["author"] = "@salmanbappi"
+        manifestPlaceholders["author"] = "@N3trune"
 
         buildConfigField("String", "COMMIT_COUNT", "\"${getCommitCount()}\"")
         buildConfigField("String", "COMMIT_SHA", "\"${getGitSha()}\"")

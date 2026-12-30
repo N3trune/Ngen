@@ -33,7 +33,7 @@ class MyAnimeListInterceptor(private val myanimelist: MyAnimeList) : Interceptor
         // Add the authorization header to the original request
         val authRequest = originalRequest.newBuilder()
             .addHeader("Authorization", "Bearer ${oauth!!.accessToken}")
-            .header("User-Agent", "AniZen v${BuildConfig.VERSION_NAME} (app.anizen)")
+            .header("User-Agent", "Ngen v${BuildConfig.VERSION_NAME} (app.ngen)")
             .build()
 
         return chain.proceed(authRequest)

@@ -312,7 +312,6 @@ class DiscordRPCService : Service() {
             val showTimestamp = connectionsPreferences.discordShowTimestamp().get()
             val showButtons = connectionsPreferences.discordShowButtons().get()
             val showDownloadButton = connectionsPreferences.discordShowDownloadButton().get()
-            val showDiscordButton = connectionsPreferences.discordShowDiscordButton().get()
 
             val name = when (discordScreen) {
                 DiscordScreen.VIDEO -> playerData.animeTitle ?: appName
@@ -357,7 +356,6 @@ class DiscordRPCService : Service() {
             val buttons = if (showButtons) {
                 buildList {
                     if (showDownloadButton) add(DOWNLOAD_BUTTON_LABEL)
-                    if (showDiscordButton) add(DISCORD_BUTTON_LABEL)
                 }.takeIf { it.isNotEmpty() }
             } else {
                 null
@@ -367,7 +365,6 @@ class DiscordRPCService : Service() {
                 Activity.Metadata(
                     buttonUrls = buildList {
                         if (showDownloadButton) add(DOWNLOAD_BUTTON_URL)
-                        if (showDiscordButton) add(DISCORD_BUTTON_URL)
                     },
                 )
             }
@@ -424,12 +421,10 @@ class DiscordRPCService : Service() {
 
             val showButtons = connectionsPreferences.discordShowButtons().get()
             val showDownloadButton = connectionsPreferences.discordShowDownloadButton().get()
-            val showDiscordButton = connectionsPreferences.discordShowDiscordButton().get()
 
             val buttons = if (showButtons) {
                 buildList {
                     if (showDownloadButton) add(DOWNLOAD_BUTTON_LABEL)
-                    if (showDiscordButton) add(DISCORD_BUTTON_LABEL)
                 }.takeIf { it.isNotEmpty() }
             } else {
                 null
@@ -439,7 +434,6 @@ class DiscordRPCService : Service() {
                 Activity.Metadata(
                     buttonUrls = buildList {
                         if (showDownloadButton) add(DOWNLOAD_BUTTON_URL)
-                        if (showDiscordButton) add(DISCORD_BUTTON_URL)
                     },
                 )
             }

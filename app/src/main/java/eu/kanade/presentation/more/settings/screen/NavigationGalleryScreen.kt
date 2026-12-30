@@ -110,7 +110,7 @@ class NavigationGalleryScreen : Screen() {
                                 name = name,
                                 description = desc,
                                 config = config,
-                                author = "AniZen System",
+                                author = "Ngen System",
                             ),
                             onApply = {
                                 uiPreferences.updateNavConfig(config)

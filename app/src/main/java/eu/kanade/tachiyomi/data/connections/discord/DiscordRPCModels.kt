@@ -23,9 +23,7 @@ const val RICH_PRESENCE_APPLICATION_ID_LONG = 1471263338934566972L
 // ANZ <--
 
 const val DOWNLOAD_BUTTON_LABEL = "Download"
-const val DOWNLOAD_BUTTON_URL = "https://github.com/salmanbappi/AniZen/releases/latest"
-const val DISCORD_BUTTON_LABEL = "Discord"
-const val DISCORD_BUTTON_URL = "https://discord.gg/J2wmZqEJnS"
+const val DOWNLOAD_BUTTON_URL = "https://github.com/N3trune/Ngen/releases/latest"
 
 @Serializable
 data class Activity(
@@ -105,9 +103,9 @@ enum class DiscordScreen(
 }
 
 // Constants for standard Rich Presence image urls
-private const val ANIZEN_LOGO_IMAGE_URL = "https://raw.githubusercontent.com/salmanbappi/AniZen/preview/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-private const val ANIMETAIL_IMAGE_URL = ANIZEN_LOGO_IMAGE_URL
-private const val ANIMETAIL_PREVIEW_IMAGE_URL = ANIZEN_LOGO_IMAGE_URL
+private const val NGEN_LOGO_IMAGE_URL = "https://raw.githubusercontent.com/N3trune/Ngen/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+private const val ANIMETAIL_IMAGE_URL = NGEN_LOGO_IMAGE_URL
+private const val ANIMETAIL_PREVIEW_IMAGE_URL = NGEN_LOGO_IMAGE_URL
 private val ANIMETAIL_IMAGE = if (isPreviewBuildType) ANIMETAIL_PREVIEW_IMAGE_URL else ANIMETAIL_IMAGE_URL
 private const val BROWSE_IMAGE_URL = "https://raw.githubusercontent.com/google/material-design-icons/master/png/action/explore/materialicons/48dp/1x/baseline_explore_white_48dp.png"
 private const val LIBRARY_IMAGE_URL = "https://raw.githubusercontent.com/google/material-design-icons/master/png/av/video_library/materialicons/48dp/1x/baseline_video_library_white_48dp.png"
@@ -115,7 +113,7 @@ private const val UPDATES_IMAGE_URL = "https://raw.githubusercontent.com/google/
 private const val HISTORY_IMAGE_URL = "https://raw.githubusercontent.com/google/material-design-icons/master/png/action/history/materialicons/48dp/1x/baseline_history_white_48dp.png"
 private const val MORE_IMAGE_URL = "https://raw.githubusercontent.com/google/material-design-icons/master/png/action/settings/materialicons/48dp/1x/baseline_settings_white_48dp.png"
 private const val WEBVIEW_IMAGE_URL = "https://raw.githubusercontent.com/google/material-design-icons/master/png/action/language/materialicons/48dp/1x/baseline_language_white_48dp.png"
-private const val VIDEO_IMAGE_URL = ANIZEN_LOGO_IMAGE_URL
-private const val MANGA_IMAGE_URL = ANIZEN_LOGO_IMAGE_URL
+private const val VIDEO_IMAGE_URL = NGEN_LOGO_IMAGE_URL
+private const val MANGA_IMAGE_URL = NGEN_LOGO_IMAGE_URL
 
 // <-- AM (DISCORD)

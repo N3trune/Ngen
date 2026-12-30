@@ -49,7 +49,7 @@ object DiscordSocialSdk {
 
     fun ensureInitialized() {
         if (initialized.compareAndSet(false, true)) {
-            System.loadLibrary("anizen_discord_social")
+            System.loadLibrary("ngen_discord_social")
             nativeInit()
         }
     }

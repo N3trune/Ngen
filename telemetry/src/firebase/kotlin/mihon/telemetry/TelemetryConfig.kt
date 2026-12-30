@@ -35,19 +35,19 @@ object TelemetryConfig {
         if (packageName !in MIHON_PACKAGES) return false
 
         // ANZ -->
-        if (ANIZEN_CERTIFICATE_FINGERPRINT.isBlank()) return true
+        if (NGEN_CERTIFICATE_FINGERPRINT.isBlank()) return true
 
         return packageManager.getPackageInfo(packageName, SignatureFlags)
             .getCertificateFingerprints()
-            .any { it == ANIZEN_CERTIFICATE_FINGERPRINT }
+            .any { it == NGEN_CERTIFICATE_FINGERPRINT }
         // ANZ <--
     }
 }
 
 // ANZ -->
-private val MIHON_PACKAGES = hashSetOf("app.anizen", "app.anizen.beta")
+private val MIHON_PACKAGES = hashSetOf("app.ngen", "app.ngen.beta")
 
 // Optional: set to your release keystore SHA-256 fingerprint (colon-separated uppercase hex)
 // to prevent forks/re-signed builds from sending data to your Firebase project.
-private const val ANIZEN_CERTIFICATE_FINGERPRINT = ""
+private const val NGEN_CERTIFICATE_FINGERPRINT = ""
 // ANZ <--

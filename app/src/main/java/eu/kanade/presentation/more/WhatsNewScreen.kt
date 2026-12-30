@@ -73,8 +73,8 @@ private fun WhatsNewScreenPreview() {
                 Foobar
 
                 ### More info
-                [salmanbappi/AniZen@23d862d17...48fb4a2e6](https://github.com/salmanbappi/AniZen/compare/23d862d17...48fb4a2e6)
-                - Hello ([@salmanbappi](@https://github.com/salmanbappi))
+                [N3trune/Ngen@23d862d17...48fb4a2e6](https://github.com/N3trune/Ngen/compare/23d862d17...48fb4a2e6)
+                - Hello ([@N3trune](@https://github.com/N3trune))
                 - World
             """.trimIndent(),
             onOpenInBrowser = {},

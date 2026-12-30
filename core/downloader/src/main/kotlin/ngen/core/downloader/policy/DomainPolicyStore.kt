@@ -1,5 +1,5 @@
 // ANZ -->
-package anizen.core.downloader.policy
+package ngen.core.downloader.policy
 
 import okhttp3.Dns
 import java.net.InetAddress

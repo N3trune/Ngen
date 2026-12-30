@@ -1,13 +1,13 @@
 // ANZ -->
-package anizen.core.downloader.worker
+package ngen.core.downloader.worker
 
-import anizen.core.downloader.model.ChunkManifest
-import anizen.core.downloader.model.ChunkState
-import anizen.core.downloader.model.DownloadProgress
-import anizen.core.downloader.model.DownloadState
-import anizen.core.downloader.orchestrator.HostConcurrencyController
-import anizen.core.downloader.policy.ChunkStore
-import anizen.core.downloader.policy.HttpPolicy
+import ngen.core.downloader.model.ChunkManifest
+import ngen.core.downloader.model.ChunkState
+import ngen.core.downloader.model.DownloadProgress
+import ngen.core.downloader.model.DownloadState
+import ngen.core.downloader.orchestrator.HostConcurrencyController
+import ngen.core.downloader.policy.ChunkStore
+import ngen.core.downloader.policy.HttpPolicy
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.currentCoroutineContext

@@ -404,7 +404,7 @@ class CommentImageUploader(
         private const val HTTP_SERVER_ERROR_MIN = 500
         private const val HTTP_SERVER_ERROR_MAX = 599
 
-        private const val ANONYMOUS_USER_AGENT = "AniZen (Android; comment media upload)"
+        private const val ANONYMOUS_USER_AGENT = "Ngen (Android; comment media upload)"
         private const val CATBOX_UPLOAD_URL = "https://catbox.moe/user/api.php"
         private const val IMGBB_ORIGIN = "https://imgbb.com"
         private const val IMGBB_UPLOAD_URL = "$IMGBB_ORIGIN/json"

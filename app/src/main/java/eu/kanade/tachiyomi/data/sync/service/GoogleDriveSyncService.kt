@@ -57,7 +57,7 @@ class GoogleDriveSyncService(context: Context, json: Json, syncPreferences: Sync
         ERROR,
     }
 
-    private val remoteFileName = "AniZen_sync.proto.gz"
+    private val remoteFileName = "Ngen_sync.proto.gz"
 
     private val googleDriveService = GoogleDriveService(context)
 

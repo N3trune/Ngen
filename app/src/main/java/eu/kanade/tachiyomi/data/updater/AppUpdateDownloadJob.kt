@@ -19,8 +19,8 @@ import androidx.work.NetworkType
 import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.OutOfQuotaPolicy
 import androidx.work.WorkerParameters
-import anizen.core.downloader.DownloadEngine
-import anizen.core.downloader.model.DownloadRequest
+import ngen.core.downloader.DownloadEngine
+import ngen.core.downloader.model.DownloadRequest
 import eu.kanade.tachiyomi.BuildConfig
 import eu.kanade.tachiyomi.data.notification.Notifications
 import eu.kanade.tachiyomi.network.NetworkHelper
@@ -176,7 +176,7 @@ class AppUpdateDownloadJob(private val context: Context, workerParams: WorkerPar
                 progressListener.update(
                     bytesRead = progress.bytesDownloaded,
                     contentLength = progress.totalBytes,
-                    done = progress.state == anizen.core.downloader.model.DownloadState.COMPLETED,
+                    done = progress.state == ngen.core.downloader.model.DownloadState.COMPLETED,
                 )
             }
             if (isStopped) {

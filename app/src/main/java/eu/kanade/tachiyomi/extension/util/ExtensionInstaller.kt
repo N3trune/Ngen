@@ -4,8 +4,8 @@ import android.content.Context
 import android.content.Intent
 import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
-import anizen.core.downloader.DownloadEngine
-import anizen.core.downloader.model.DownloadRequest
+import ngen.core.downloader.DownloadEngine
+import ngen.core.downloader.model.DownloadRequest
 import eu.kanade.domain.base.BasePreferences
 import eu.kanade.tachiyomi.R
 import eu.kanade.tachiyomi.data.notification.NotificationHandler

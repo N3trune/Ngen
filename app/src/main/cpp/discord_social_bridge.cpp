@@ -19,7 +19,7 @@
 
 namespace {
 
-constexpr const char* kLogTag = "AnizenDiscordSDK";
+constexpr const char* kLogTag = "NgenDiscordSDK";
 
 JavaVM* g_jvm = nullptr;
 jclass g_bridgeClass = nullptr;

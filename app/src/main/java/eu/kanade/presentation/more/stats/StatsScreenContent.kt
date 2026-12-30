@@ -356,7 +356,7 @@ private fun AiIntelligenceSection(
                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         IconButton(
                             onClick = {
-                                context.copyToClipboard("AniZen AI Analysis", analysis)
+                                context.copyToClipboard("Ngen AI Analysis", analysis)
                             },
                             modifier = Modifier.size(32.dp),
                         ) {

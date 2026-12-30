@@ -42,8 +42,6 @@ import eu.kanade.tachiyomi.util.system.toast
 import kotlinx.coroutines.launch
 import logcat.LogPriority
 import mihon.icons.materialsymbols.MaterialSymbols
-import mihon.icons.materialsymbols.rounded.Favorite
-import mihon.icons.simpleicons.Discord
 import mihon.icons.simpleicons.Github
 import mihon.icons.simpleicons.SimpleIcons
 import tachiyomi.core.common.util.lang.withIOContext
@@ -240,14 +238,6 @@ object AboutScreen : Screen() {
                             title = stringResource(MR.strings.privacy_policy),
                             onClick = { uriHandler.openUri("https://mihon.app/privacy/") },
                         )
-
-                        // ANZ -->
-                        MoreItem(
-                            title = stringResource(MR.strings.label_sponsor_me),
-                            icon = if (useContainer) MaterialSymbols.Rounded.Favorite else null,
-                            onClick = { uriHandler.openUri("https://www.patreon.com/10625779/join") },
-                        )
-                        // ANZ <--
                     }
                 }
 
@@ -256,18 +246,11 @@ object AboutScreen : Screen() {
                     item {
                         MoreSection(title = "Links", useContainer = true) {
                             MoreItem(
-                                title = "Discord",
-                                subtitle = "Join our community",
-                                icon = SimpleIcons.Discord,
-                                iconTint = Color(0xFF5865F2),
-                                onClick = { uriHandler.openUri("https://discord.gg/J2wmZqEJnS") },
-                            )
-                            MoreItem(
                                 title = "GitHub",
                                 subtitle = "Source code",
                                 icon = SimpleIcons.Github,
                                 iconTint = MaterialTheme.colorScheme.onSurface,
-                                onClick = { uriHandler.openUri("https://github.com/salmanbappi/AniZen") },
+                                onClick = { uriHandler.openUri("https://github.com/N3trune/Ngen") },
                             )
                         }
                     }
@@ -280,14 +263,9 @@ object AboutScreen : Screen() {
                             horizontalArrangement = Arrangement.Center,
                         ) {
                             LinkIcon(
-                                label = "Discord",
-                                icon = SimpleIcons.Discord,
-                                url = "https://discord.gg/J2wmZqEJnS",
-                            )
-                            LinkIcon(
                                 label = "GitHub",
                                 icon = SimpleIcons.Github,
-                                url = "https://github.com/salmanbappi/AniZen",
+                                url = "https://github.com/N3trune/Ngen",
                             )
                         }
                     }

@@ -631,7 +631,7 @@ class MainActivity : BaseActivity() {
     }
 
     private fun Intent.isAddExtensionRepoIntent(): Boolean {
-        val validSchemes = setOf("anizen", "aniyomi", "mihon", "tachiyomi")
+        val validSchemes = setOf("ngen", "aniyomi", "mihon", "tachiyomi")
         val validHosts = setOf("add-repo", "extension-store")
         return scheme in validSchemes && data?.host in validHosts
     }

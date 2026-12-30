@@ -1,4 +1,4 @@
-# AniZen Project Conductor
+# Ngen Project Conductor
 
 ## Index
 - [Tracks Registry](./tracks.md)

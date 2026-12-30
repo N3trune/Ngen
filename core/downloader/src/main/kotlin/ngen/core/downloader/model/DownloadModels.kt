@@ -1,12 +1,12 @@
 // ANZ -->
-package anizen.core.downloader.model
+package ngen.core.downloader.model
 
 import kotlinx.serialization.Serializable
 import okhttp3.Headers
 import java.io.File
 
 /**
- * Generic download request accepted by [anizen.core.downloader.DownloadEngine] for
+ * Generic download request accepted by [ngen.core.downloader.DownloadEngine] for
  * episode streams, extension APKs, and app self-updates.
  */
 data class DownloadRequest(

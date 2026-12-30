@@ -144,7 +144,7 @@ private const val MASK_BYTE = 0xFF
  * never allocates multi-pass RenderEffect / Scratch RenderTarget GPU buffers per scroll frame.
  */
 private object BackdropBlurTransformation : Transformation() {
-    override val cacheKey: String = "anizen_backdrop_blur_${BACKDROP_IMAGE_SIZE}_$BACKDROP_BLUR_RADIUS"
+    override val cacheKey: String = "ngen_backdrop_blur_${BACKDROP_IMAGE_SIZE}_$BACKDROP_BLUR_RADIUS"
 
     override suspend fun transform(input: Bitmap, size: Size): Bitmap {
         val software = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && input.config == Bitmap.Config.HARDWARE) {

@@ -27,7 +27,7 @@ import java.io.BufferedReader
 import java.io.File
 import java.io.InputStreamReader
 
-private val PACKAGE_PATTERN = Regex("""(eu\.kanade|app\.anizen|mpv|ffmpeg|AndroidRuntime|libc|DEBUG|System\.err|XLog|FileUtils|ActivityThread|InputDispatcher)""")
+private val PACKAGE_PATTERN = Regex("""(eu\.kanade|app\.ngen|mpv|ffmpeg|AndroidRuntime|libc|DEBUG|System\.err|XLog|FileUtils|ActivityThread|InputDispatcher)""")
 private val PII_REDACTION_PATTERN = Regex("""(?:authorization|cookie|set-cookie):\s*[^\n\r]+|(?<=\?|&)[^=]+=[^&\s]*|(?:[a-zA-Z0-9+_.-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})|(?:auth|token|key|password|secret|sid|session)=[a-zA-Z0-9._-]+""", RegexOption.IGNORE_CASE)
 private val TRACE_TRIGGER_PATTERN = Regex("""(FATAL EXCEPTION|Native crash|SIGSEGV|SIGABRT|mpv: error|Check failed)""", RegexOption.IGNORE_CASE)
 private val NATIVE_PC_PATTERN = Regex("""#\d+ pc """)
@@ -53,7 +53,7 @@ class AiManager(
     companion object {
         // Circuit Breaker Config
         private val MAP_VERSION = 132
-        private val REMOTE_KILL_SWITCH_URL = "https://raw.githubusercontent.com/salmanbappi/anikku-config/main/ai_kill_switch.json"
+        private val REMOTE_KILL_SWITCH_URL = ""
     }
 
     fun resetCircuitBreaker() {
@@ -98,7 +98,7 @@ class AiManager(
 
         val customPrompt = aiPreferences.aiSystemPrompt().get()
         val defaultSystemInstruction = """
-            You are the 'AniZen System Assistant', a senior systems engineer.
+            You are the 'Ngen System Assistant', a senior systems engineer.
             You have access to native diagnostic tools for logs, system maps, the user's anime library, and EverythingMoe extension intelligence.
 
             OPERATIONAL PROTOCOLS:
@@ -221,6 +221,7 @@ class AiManager(
     }
 
     private suspend fun isRemoteKillSwitchActive(): Boolean = withIOContext {
+        if (REMOTE_KILL_SWITCH_URL.isBlank()) return@withIOContext false
         try {
             val request = Request.Builder().url(REMOTE_KILL_SWITCH_URL).build()
             networkHelper.client.newCall(request).execute().use {
@@ -383,7 +384,7 @@ class AiManager(
                 emptyList()
             }
             return if (sources.isEmpty()) {
-                "No extensions or sources currently installed in AniZen."
+                "No extensions or sources currently installed in Ngen."
             } else {
                 "Registered Sources in App:\n" + sources.joinToString("\n") { s ->
                     val bUrl = (s as? eu.kanade.tachiyomi.animesource.online.AnimeHttpSource)?.baseUrl ?: (s as? eu.kanade.tachiyomi.source.online.HttpSource)?.baseUrl ?: "N/A"
@@ -434,7 +435,7 @@ class AiManager(
         return toolContext.toString().trim()
     }
 
-    private fun getDeviceInfo(): String = "Model: ${android.os.Build.MODEL}, SDK: ${android.os.Build.VERSION.SDK_INT}, App: AniZen"
+    private fun getDeviceInfo(): String = "Model: ${android.os.Build.MODEL}, SDK: ${android.os.Build.VERSION.SDK_INT}, App: Ngen"
 
     suspend fun getErrorCount(): Int = withIOContext {
         try {
@@ -867,8 +868,8 @@ class AiManager(
         val request = Request.Builder()
             .url("https://openrouter.ai/api/v1/chat/completions")
             .header("Authorization", "Bearer $apiKey")
-            .header("HTTP-Referer", "https://github.com/salmanbappi/AniZen")
-            .header("X-Title", "AniZen")
+            .header("HTTP-Referer", "https://github.com/N3trune/Ngen")
+            .header("X-Title", "Ngen")
             .header("Content-Type", "application/json")
             .post(json.encodeToString(GroqRequest.serializer(), requestBody).toRequestBody(jsonMediaType))
             .build()

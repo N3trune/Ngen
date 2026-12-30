@@ -1,12 +1,12 @@
 // ANZ -->
-package anizen.core.downloader.policy
+package ngen.core.downloader.policy
 
-import anizen.core.downloader.model.ChunkManifest
+import ngen.core.downloader.model.ChunkManifest
 import kotlinx.serialization.json.Json
 import java.io.File
 
 /**
- * Persists per-part [anizen.core.downloader.model.ChunkState] byte offsets using
+ * Persists per-part [ngen.core.downloader.model.ChunkState] byte offsets using
  * [DownloadDatabase] (SQLite) on Android, with a JSON sidecar fallback when no database
  * is attached (e.g., headless JVM tests).
  */
