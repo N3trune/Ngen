@@ -57,8 +57,8 @@ android {
     defaultConfig {
         applicationId = "app.ngen"
 
-        versionCode = 736
-        versionName = "1.1.9"
+        versionCode = 737
+        versionName = "1.1.10"
 
         manifestPlaceholders["author"] = "@N3trune"
 
