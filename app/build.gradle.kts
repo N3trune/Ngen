@@ -100,7 +100,18 @@ android {
                 "proguard-rules.pro",
             )
 
-            signingConfig = signingConfigs.getByName("release")
+            // ANZ -->
+            val releaseSigningConfig = signingConfigs.getByName("release")
+            val hasReleaseSigning = !releaseSigningConfig.storePassword.isNullOrBlank() &&
+                !releaseSigningConfig.keyAlias.isNullOrBlank() &&
+                !releaseSigningConfig.keyPassword.isNullOrBlank() &&
+                releaseSigningConfig.storeFile?.exists() == true
+            signingConfig = if (hasReleaseSigning) {
+                releaseSigningConfig
+            } else {
+                signingConfigs.getByName("debug")
+            }
+            // ANZ <--
 
             buildConfigField("String", "BUILD_TIME", "\"${getBuildTime(useLastCommitTime = true)}\"")
         }
